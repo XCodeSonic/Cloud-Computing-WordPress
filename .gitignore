@@ -1,0 +1,30 @@
+# Only the custom theme is published.
+# WordPress core, wp-config.php (database password + secret keys), database dumps,
+# and uploads (photos, CVs, documents, videos) are never committed.
+/*
+!/.gitignore
+!/README.md
+!/wp-content/
+/wp-content/*
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/wp-portfolio-theme/
+
+# Safety net: block private file types anywhere, even inside the theme
+*.sql
+*.sql.gz
+*.sqlite
+*.db
+wp-config.php
+.env
+.env.*
+*.log
+*.pdf
+*.heic
+*.mov
+*.mp4
+*.zip
+*.bak
+debug.log
+.DS_Store
+Thumbs.db
