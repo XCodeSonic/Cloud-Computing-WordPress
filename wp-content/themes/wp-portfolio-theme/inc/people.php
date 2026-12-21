@@ -271,7 +271,9 @@ function pp_get_people() {
 			'id' => $id, 'name' => get_the_title( $id ), 'slug' => $p->post_name, 'first' => strtok( get_the_title( $id ), ' ' ),
 			'role' => (string) get_post_meta( $id, '_pp_role', true ), 'tagline' => (string) get_post_meta( $id, '_pp_tagline', true ),
 			'email' => (string) get_post_meta( $id, '_pp_email', true ), 'photo' => (string) $photo,
-			'about' => apply_filters( 'the_content', $p->post_content ),
+			/* single line breaks (common when text is pasted from a PDF or Word) become spaces so the bio
+			   flows as normal paragraphs; blank lines still start a new paragraph */
+			'about' => preg_replace( '/<br\s*\/?>\s*/i', ' ', apply_filters( 'the_content', $p->post_content ) ),
 			'offers' => array_values( array_filter( (array) get_post_meta( $id, '_pp_offers', true ) ) ),
 			'links'  => array_values( array_filter( (array) get_post_meta( $id, '_pp_links', true ) ) ),
 			'certs'  => $certs,

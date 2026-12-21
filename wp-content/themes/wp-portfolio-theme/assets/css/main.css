@@ -6486,3 +6486,10 @@ html.pp-transition-in .c-scrollbar, html.pp-transitioning .c-scrollbar { opacity
 .pp-ht-pop-check { display: flex; align-items: center; gap: .55em; padding-top: 1.1em; border-top: 1px solid rgba(28, 29, 32, .1); font-size: .85em; opacity: .7; cursor: pointer; user-select: none; }
 .pp-ht-pop-check input { width: 1.05em; height: 1.05em; margin: 0; accent-color: var(--color-dark); cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .pp-ht-pop, .pp-ht-pop-card { transition: none; } }
+
+/* About: when the photo is on the left, keep the bio clear of the person navigator on the right */
+@media screen and (min-width: 1000px) {
+   .person:not(.rev) .pp-prof-main { padding-right: max(0px, calc(17em - var(--container-padding) * .58)); }
+}
+/* About: bios justified (even left and right edges); hyphenation keeps word gaps even */
+.pp-prof-about p { text-align: justify; text-justify: inter-word; -webkit-hyphens: auto; hyphens: auto; }
