@@ -85,10 +85,10 @@ After activating the theme:
 2. **Hero**: Appearance → Customize → Portfolio homepage → *Hero*: upload the hero image (a transparent PNG cut-out works best), the title lines and the intro text.
 3. **People**: Dashboard → **People → Add New** for each team member (name, role, tagline, photo, bio, education, offers, certificates, tech stack, tools, CV, links). Use the *Order* box to set the order.
 4. **Projects**: Dashboard → **Projects → Add New**. Add a cover, details, team members and content blocks.
-5. **Portfolio settings**: Appearance → **Portfolio settings**: homepage sections, "Trusted by" clients, social links, contact email and the spam check.
+5. **Portfolio settings**: Appearance → **Portfolio settings**: homepage sections, Trusted by clients, social links, contact email and the spam check.
 6. **SEO**: Appearance → Customize → Portfolio homepage → *SEO & sharing*: default description and share image.
 
-## Project structure
+## Project structure    
 
 ```
 wp-content/themes/wp-portfolio-theme/
